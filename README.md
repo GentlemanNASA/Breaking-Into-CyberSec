@@ -166,4 +166,4 @@ Contributions welcome — see [`appendices/CONTRIBUTING.md`](appendices/CONTRIBU
 
 Salary, demand, and exam details are cited in [`appendices/CAREER-GUIDE.md`](appendices/CAREER-GUIDE.md) and [`appendices/CERTIFICATIONS.md`](appendices/CERTIFICATIONS.md) (BLS, CyberSeek, ISC2, Robert Half, CompTIA). Resources were chosen for being current and free-first; anything possibly outdated is flagged. **Always verify prices and exam versions on the official vendor page before you pay.** Links and facts were last checked on 8 December 2026.
 
-*Built as an open, free resource. If this helps you, star the repo and pay it forward.*
+*Built as an open, free resource...most probably because I feel lazy to teach but If this helps you, star the repo and share the gospel😅.**
